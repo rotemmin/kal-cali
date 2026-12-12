@@ -6,7 +6,7 @@ Built for and handed over to the [Mityaalim](https://www.mityaalim.org) nonprofi
 
 **Live app:** [kal-cali.vercel.app](https://kal-cali.vercel.app)
 
-![Kal-Cali welcome screen](screenshot.png)
+![Kal-Cali welcome screen](kalcali_homepage.jpeg)
 
 ## Features
 
